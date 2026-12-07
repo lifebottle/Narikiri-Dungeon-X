@@ -5,10 +5,10 @@
     <Entry>
       <PointerOffset>4</PointerOffset>
       <JapaneseText>戦闘の流れ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>The Flow of Battle</EnglishText>
       <Notes/>
       <Id>1</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>26</PointerOffset>
@@ -20,18 +20,24 @@
 キャラが強くなるよ。
 また、倒した敵から
 &lt;DarkCyan&gt;アイテム&lt;DarkBlue&gt;を入手できることもあるよ！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>As you explore dungeons and progress the
+story you will eventually encounter enemies
+in battle. Losing a battle results in a
+&lt;Red&gt;Game Over.
+&lt;DarkBlue&gt;Winning battles rewards you with
+&lt;DarkGreen&gt;experience points and &lt;DarkCyan&gt;items&lt;DarkBlue&gt; to make
+your characters stronger!</EnglishText>
       <Notes/>
       <Id>2</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>684</PointerOffset>
       <JapaneseText>エンカウント方法</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Random Encounters</EnglishText>
       <Notes/>
       <Id>3</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>706</PointerOffset>
@@ -43,18 +49,26 @@
 「たくさん戦いたい！」
 というときは&lt;DarkCyan&gt;ダークボトル&lt;DarkBlue&gt;を、
 フリー移動中に使おう！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Moving through dungeons may trigger
+&lt;Red&gt;Random Encounters&lt;DarkBlue&gt; where you battle enemies.
+
+If you want to avoid enemies, use a
+&lt;DarkCyan&gt;Holy Bottle&lt;DarkBlue&gt; which decreases encounter rates!
+
+If you're looking for even more fights, use a
+&lt;DarkCyan&gt;Dark Bottle&lt;DarkBlue&gt; to increase encounter rates
+and battle to your heart's content!</EnglishText>
       <Notes/>
       <Id>4</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1364</PointerOffset>
       <JapaneseText>エンカウント方法２</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Symbol Encounters</EnglishText>
       <Notes/>
       <Id>5</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1386</PointerOffset>
@@ -76,10 +90,10 @@
     <Entry>
       <PointerOffset>2044</PointerOffset>
       <JapaneseText>戦闘操作</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combat Controls</EnglishText>
       <Notes/>
       <Id>7</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2066</PointerOffset>
@@ -101,10 +115,10 @@
     <Entry>
       <PointerOffset>2724</PointerOffset>
       <JapaneseText>通常技の出し方</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to use Normal Attacks</EnglishText>
       <Notes/>
       <Id>9</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2746</PointerOffset>
@@ -125,10 +139,10 @@
     <Entry>
       <PointerOffset>3404</PointerOffset>
       <JapaneseText>術技の出し方１</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to use Artes (1)</EnglishText>
       <Notes/>
       <Id>11</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3426</PointerOffset>
@@ -149,10 +163,10 @@
     <Entry>
       <PointerOffset>4084</PointerOffset>
       <JapaneseText>術技の出し方２</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to use Artes (2)</EnglishText>
       <Notes/>
       <Id>13</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4106</PointerOffset>
@@ -173,10 +187,10 @@
     <Entry>
       <PointerOffset>4764</PointerOffset>
       <JapaneseText>防御方法</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Defending</EnglishText>
       <Notes/>
       <Id>15</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>4786</PointerOffset>
@@ -198,10 +212,10 @@
     <Entry>
       <PointerOffset>5444</PointerOffset>
       <JapaneseText>飛行キャラの操作</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to Control Flying Characters</EnglishText>
       <Notes/>
       <Id>17</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>5466</PointerOffset>
@@ -221,10 +235,10 @@
     <Entry>
       <PointerOffset>6124</PointerOffset>
       <JapaneseText>戦闘メニューについて</JapaneseText>
-      <EnglishText/>
+      <EnglishText>About Battle Menu</EnglishText>
       <Notes/>
       <Id>19</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6146</PointerOffset>
@@ -246,10 +260,10 @@
     <Entry>
       <PointerOffset>6804</PointerOffset>
       <JapaneseText>戦闘中のアイテム使用</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to use Items in Combat</EnglishText>
       <Notes/>
       <Id>21</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>6826</PointerOffset>
@@ -268,10 +282,10 @@
     <Entry>
       <PointerOffset>7484</PointerOffset>
       <JapaneseText>隊列を設定しよう！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Let's set our Formations!</EnglishText>
       <Notes/>
       <Id>23</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>7506</PointerOffset>
@@ -293,10 +307,10 @@
     <Entry>
       <PointerOffset>8164</PointerOffset>
       <JapaneseText>作戦の設定</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Strategy Settings</EnglishText>
       <Notes/>
       <Id>25</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8186</PointerOffset>
@@ -318,10 +332,10 @@
     <Entry>
       <PointerOffset>8844</PointerOffset>
       <JapaneseText>号令って？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>What are Commands?</EnglishText>
       <Notes/>
       <Id>27</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>8866</PointerOffset>
@@ -343,10 +357,10 @@
     <Entry>
       <PointerOffset>9524</PointerOffset>
       <JapaneseText>逃走ゲージ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Escape Gauge</EnglishText>
       <Notes/>
       <Id>29</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>9546</PointerOffset>
@@ -367,10 +381,10 @@
     <Entry>
       <PointerOffset>10204</PointerOffset>
       <JapaneseText>操作モード変更</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Switching Control Modes</EnglishText>
       <Notes/>
       <Id>31</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>10226</PointerOffset>
@@ -392,10 +406,10 @@
     <Entry>
       <PointerOffset>10884</PointerOffset>
       <JapaneseText>操作キャラ切り替え</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Changing Controlled Characters</EnglishText>
       <Notes/>
       <Id>33</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>10906</PointerOffset>
@@ -413,10 +427,10 @@
     <Entry>
       <PointerOffset>11564</PointerOffset>
       <JapaneseText>戦闘カメラ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combat Camera Controls</EnglishText>
       <Notes/>
       <Id>35</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>11586</PointerOffset>
@@ -438,10 +452,10 @@
     <Entry>
       <PointerOffset>12244</PointerOffset>
       <JapaneseText>敵情報を見よう！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Examine the Enemy!</EnglishText>
       <Notes/>
       <Id>37</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>12266</PointerOffset>
@@ -463,10 +477,10 @@
     <Entry>
       <PointerOffset>12924</PointerOffset>
       <JapaneseText>ターゲット切り替え</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Changing Targets</EnglishText>
       <Notes/>
       <Id>39</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>12946</PointerOffset>
@@ -735,10 +749,10 @@
     <Entry>
       <PointerOffset>20404</PointerOffset>
       <JapaneseText>状態異常について</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effects</EnglishText>
       <Notes/>
       <Id>61</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>20426</PointerOffset>
@@ -760,10 +774,10 @@
     <Entry>
       <PointerOffset>21084</PointerOffset>
       <JapaneseText>状態異常「熱毒」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Poison</EnglishText>
       <Notes/>
       <Id>63</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>21106</PointerOffset>
@@ -784,10 +798,10 @@
     <Entry>
       <PointerOffset>21764</PointerOffset>
       <JapaneseText>状態異常「麻痺」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Paralysis</EnglishText>
       <Notes/>
       <Id>65</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>21786</PointerOffset>
@@ -809,10 +823,10 @@
     <Entry>
       <PointerOffset>22444</PointerOffset>
       <JapaneseText>状態異常「石化」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Petrification</EnglishText>
       <Notes/>
       <Id>67</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>22466</PointerOffset>
@@ -834,10 +848,10 @@
     <Entry>
       <PointerOffset>23124</PointerOffset>
       <JapaneseText>状態異常「睡眠」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Sleep</EnglishText>
       <Notes/>
       <Id>69</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>23146</PointerOffset>
@@ -857,10 +871,10 @@
     <Entry>
       <PointerOffset>23804</PointerOffset>
       <JapaneseText>状態異常「封印」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Silence</EnglishText>
       <Notes/>
       <Id>71</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>23826</PointerOffset>
@@ -881,10 +895,10 @@
     <Entry>
       <PointerOffset>24484</PointerOffset>
       <JapaneseText>状態異常「暗闇」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Blind</EnglishText>
       <Notes/>
       <Id>73</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>24506</PointerOffset>
@@ -906,10 +920,10 @@
     <Entry>
       <PointerOffset>25164</PointerOffset>
       <JapaneseText>状態異常「停止」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Stop</EnglishText>
       <Notes/>
       <Id>75</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>25186</PointerOffset>
@@ -931,10 +945,10 @@
     <Entry>
       <PointerOffset>25844</PointerOffset>
       <JapaneseText>状態異常「気絶」</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Effect: Dizzy</EnglishText>
       <Notes/>
       <Id>77</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>25866</PointerOffset>
@@ -953,10 +967,10 @@
     <Entry>
       <PointerOffset>26524</PointerOffset>
       <JapaneseText>ソロモード</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Solo Mode</EnglishText>
       <Notes/>
       <Id>79</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>26546</PointerOffset>
@@ -976,10 +990,10 @@
     <Entry>
       <PointerOffset>27204</PointerOffset>
       <JapaneseText>フリーパーティ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Free Party Mode</EnglishText>
       <Notes/>
       <Id>81</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>27226</PointerOffset>
@@ -1000,10 +1014,10 @@
     <Entry>
       <PointerOffset>27884</PointerOffset>
       <JapaneseText>スキルって？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>What are Skills?</EnglishText>
       <Notes/>
       <Id>83</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>27906</PointerOffset>
@@ -1025,10 +1039,10 @@
     <Entry>
       <PointerOffset>28564</PointerOffset>
       <JapaneseText>コスチュームって？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>What's a Costume?</EnglishText>
       <Notes/>
       <Id>85</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>28586</PointerOffset>
@@ -1050,10 +1064,10 @@
     <Entry>
       <PointerOffset>29244</PointerOffset>
       <JapaneseText>何が装備できるの？</JapaneseText>
-      <EnglishText/>
+      <EnglishText>What can characters equip?</EnglishText>
       <Notes/>
       <Id>87</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>29266</PointerOffset>
@@ -1075,10 +1089,10 @@
     <Entry>
       <PointerOffset>29924</PointerOffset>
       <JapaneseText>スキル・術技の取得</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Learning Skills and Artes</EnglishText>
       <Notes/>
       <Id>89</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>29946</PointerOffset>
@@ -1100,10 +1114,10 @@
     <Entry>
       <PointerOffset>30604</PointerOffset>
       <JapaneseText>術技の種類</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Types of Attacks</EnglishText>
       <Notes/>
       <Id>91</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>30626</PointerOffset>
@@ -1200,10 +1214,10 @@
     <Entry>
       <PointerOffset>33324</PointerOffset>
       <JapaneseText>属性付与について</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Changing Elements</EnglishText>
       <Notes/>
       <Id>99</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>33346</PointerOffset>
@@ -1347,10 +1361,10 @@
     <Entry>
       <PointerOffset>37404</PointerOffset>
       <JapaneseText>オーバーブレイブ１</JapaneseText>
-      <EnglishText/>
+      <EnglishText>OverBrave 1</EnglishText>
       <Notes/>
       <Id>111</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>37426</PointerOffset>
@@ -1372,10 +1386,10 @@
     <Entry>
       <PointerOffset>38084</PointerOffset>
       <JapaneseText>オーバーブレイブ２</JapaneseText>
-      <EnglishText/>
+      <EnglishText>OverBrave 2</EnglishText>
       <Notes/>
       <Id>113</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>38106</PointerOffset>
@@ -1394,10 +1408,10 @@
     <Entry>
       <PointerOffset>38764</PointerOffset>
       <JapaneseText>オーバーブレイブ３</JapaneseText>
-      <EnglishText/>
+      <EnglishText>OverBrave 3</EnglishText>
       <Notes/>
       <Id>115</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>38786</PointerOffset>
@@ -1416,10 +1430,10 @@
     <Entry>
       <PointerOffset>39444</PointerOffset>
       <JapaneseText>秘奥義発動！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Activate your Mystic Arte!</EnglishText>
       <Notes/>
       <Id>117</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>39466</PointerOffset>
@@ -1513,10 +1527,10 @@
     <Entry>
       <PointerOffset>42164</PointerOffset>
       <JapaneseText>チェインパートナー２</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Chain Partner 2</EnglishText>
       <Notes/>
       <Id>125</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>42186</PointerOffset>
@@ -1538,10 +1552,10 @@
     <Entry>
       <PointerOffset>42844</PointerOffset>
       <JapaneseText>チェインパートナー３</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Chain Partner 3</EnglishText>
       <Notes/>
       <Id>127</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>42866</PointerOffset>
@@ -1563,10 +1577,10 @@
     <Entry>
       <PointerOffset>43524</PointerOffset>
       <JapaneseText>チェインパートナー４</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Chain Partner 4</EnglishText>
       <Notes/>
       <Id>129</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>43546</PointerOffset>
@@ -1636,10 +1650,10 @@
     <Entry>
       <PointerOffset>45564</PointerOffset>
       <JapaneseText>素早い連携</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Basoc Cp,bps</EnglishText>
       <Notes/>
       <Id>135</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>45586</PointerOffset>
@@ -1660,10 +1674,10 @@
     <Entry>
       <PointerOffset>46244</PointerOffset>
       <JapaneseText>難易度の高い連携</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Advanced Combos</EnglishText>
       <Notes/>
       <Id>137</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>46266</PointerOffset>
@@ -1710,10 +1724,10 @@
     <Entry>
       <PointerOffset>47604</PointerOffset>
       <JapaneseText>スロットの増加</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Increased Arte Slots</EnglishText>
       <Notes/>
       <Id>141</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>47626</PointerOffset>
@@ -1733,10 +1747,10 @@
     <Entry>
       <PointerOffset>48284</PointerOffset>
       <JapaneseText>敵の背後を突く！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Strike from Behind!</EnglishText>
       <Notes/>
       <Id>143</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>48306</PointerOffset>
@@ -1754,10 +1768,10 @@
     <Entry>
       <PointerOffset>48964</PointerOffset>
       <JapaneseText>敵がダウンした！</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Knockdown!</EnglishText>
       <Notes/>
       <Id>145</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>48986</PointerOffset>
@@ -1777,10 +1791,10 @@
     <Entry>
       <PointerOffset>49644</PointerOffset>
       <JapaneseText>コンボの稼ぎ方</JapaneseText>
-      <EnglishText/>
+      <EnglishText>How to Extend Combos</EnglishText>
       <Notes/>
       <Id>147</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>49666</PointerOffset>
@@ -1799,10 +1813,10 @@
     <Entry>
       <PointerOffset>50324</PointerOffset>
       <JapaneseText>テクニカルスマッシュ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Technical Smash</EnglishText>
       <Notes/>
       <Id>149</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>50346</PointerOffset>
@@ -1824,10 +1838,10 @@
     <Entry>
       <PointerOffset>51004</PointerOffset>
       <JapaneseText>Ｂｕｓｔｅｒ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Buster</EnglishText>
       <Notes/>
       <Id>151</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>51026</PointerOffset>
@@ -1844,10 +1858,10 @@
     <Entry>
       <PointerOffset>51684</PointerOffset>
       <JapaneseText>Ｃｈａｉｎ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Chain</EnglishText>
       <Notes/>
       <Id>153</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>51706</PointerOffset>
@@ -1865,10 +1879,10 @@
     <Entry>
       <PointerOffset>52364</PointerOffset>
       <JapaneseText>ＮｏＤａｍａｇｅ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>No Damage</EnglishText>
       <Notes/>
       <Id>155</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>52386</PointerOffset>
@@ -1887,10 +1901,10 @@
     <Entry>
       <PointerOffset>53044</PointerOffset>
       <JapaneseText>Ａｅｒｉａｌ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Aerial</EnglishText>
       <Notes/>
       <Id>157</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>53066</PointerOffset>
@@ -1906,10 +1920,10 @@
     <Entry>
       <PointerOffset>53724</PointerOffset>
       <JapaneseText>Ｔｒｉａｎｇｌｅ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Triangle</EnglishText>
       <Notes/>
       <Id>159</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>53746</PointerOffset>
@@ -1926,10 +1940,10 @@
     <Entry>
       <PointerOffset>54404</PointerOffset>
       <JapaneseText>Ｓｔ．Ｄａｍａｇｅ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Status Damage</EnglishText>
       <Notes/>
       <Id>161</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>54426</PointerOffset>
@@ -1947,10 +1961,10 @@
     <Entry>
       <PointerOffset>55084</PointerOffset>
       <JapaneseText>Ａｃｔｉｏｎ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Action</EnglishText>
       <Notes/>
       <Id>163</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>55106</PointerOffset>
@@ -1971,10 +1985,10 @@
     <Entry>
       <PointerOffset>55764</PointerOffset>
       <JapaneseText>ＯｖｅｒＢｒａｖｅ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>OverBrave</EnglishText>
       <Notes/>
       <Id>165</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>55786</PointerOffset>
@@ -2084,10 +2098,10 @@
     <Entry>
       <PointerOffset>59164</PointerOffset>
       <JapaneseText>基本操作</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Basic Controls</EnglishText>
       <Notes/>
       <Id>175</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>59186</PointerOffset>
@@ -2106,10 +2120,10 @@
     <Entry>
       <PointerOffset>59844</PointerOffset>
       <JapaneseText>ソーサラーリング</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Sorcerer's Ring</EnglishText>
       <Notes/>
       <Id>177</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>59866</PointerOffset>
@@ -2131,10 +2145,10 @@
     <Entry>
       <PointerOffset>60524</PointerOffset>
       <JapaneseText>スキップ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Skipping Cutscenes</EnglishText>
       <Notes/>
       <Id>179</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>60546</PointerOffset>
@@ -2326,10 +2340,10 @@
     <Entry>
       <PointerOffset>65964</PointerOffset>
       <JapaneseText>装備</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Equipment</EnglishText>
       <Notes/>
       <Id>195</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>65986</PointerOffset>
@@ -2446,10 +2460,10 @@
     <Entry>
       <PointerOffset>69364</PointerOffset>
       <JapaneseText>作戦編集</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Editing Strategies</EnglishText>
       <Notes/>
       <Id>205</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>69386</PointerOffset>
@@ -2466,10 +2480,10 @@
     <Entry>
       <PointerOffset>70044</PointerOffset>
       <JapaneseText>称号</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Titles</EnglishText>
       <Notes/>
       <Id>207</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>70066</PointerOffset>
@@ -2489,10 +2503,10 @@
     <Entry>
       <PointerOffset>70724</PointerOffset>
       <JapaneseText>称号の付け替え</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Changing Titles</EnglishText>
       <Notes/>
       <Id>209</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>70746</PointerOffset>
@@ -2507,10 +2521,10 @@
     <Entry>
       <PointerOffset>71404</PointerOffset>
       <JapaneseText>コスチューム</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Costume</EnglishText>
       <Notes/>
       <Id>211</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>71426</PointerOffset>
@@ -2582,10 +2596,10 @@
     <Entry>
       <PointerOffset>73444</PointerOffset>
       <JapaneseText>レコード</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Records</EnglishText>
       <Notes/>
       <Id>217</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>73466</PointerOffset>

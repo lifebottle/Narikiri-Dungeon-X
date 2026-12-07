@@ -258,10 +258,19 @@ adjust the camera.</EnglishText>
 &lt;CIRCLE&gt;＋&lt;DPAD_U&gt;：通常技（振り上げる攻撃）
 &lt;CIRCLE&gt;＋&lt;DPAD_D&gt;：通常技（振り下ろす攻撃）
 &lt;CIRCLE&gt;＋&lt;DPAD_LR&gt;：通常技（突く攻撃）</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Attack Button Combinations]
+By pressing &lt;icon:16&gt; simultaneously with &lt;icon:1&gt; you can
+perform different normal attacks. Here are some
+examples of the kinds of attacks available through
+Button Combinations.
+
+&lt;CIRCLE&gt;: Normal attack.
+&lt;CIRCLE&gt;+&lt;DPAD_U&gt;: Launcher/Anti-Air Normal Attack.
+&lt;CIRCLE&gt;+&lt;DPAD_D&gt;: Downward aimed Normal Attack.
+&lt;CIRCLE&gt;+&lt;DPAD_LR&gt;: Forward moving Normal Attack</EnglishText>
       <Notes/>
       <Id>20</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>260</PointerOffset>
@@ -273,10 +282,18 @@ adjust the camera.</EnglishText>
 &lt;CROSS&gt;＋&lt;DPAD_U&gt;：術技（設定した攻撃Ａ）
 &lt;CROSS&gt;＋&lt;DPAD_D&gt;：術技（設定した攻撃Ａ）
 &lt;CROSS&gt;＋&lt;DPAD_LR&gt;：術技（設定した攻撃Ａ）</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Arte Button Combinations]
+You can also press &lt;icon:2&gt; simultaneously with &lt;icon:16&gt;
+to do different artes according to what you
+assigned to that character.
+
+&lt;CROSS&gt; Neutrally assigned arte.
+&lt;CROSS&gt;+&lt;DPAD_U&gt;: Arte assigned upward.
+&lt;CROSS&gt;+&lt;DPAD_D&gt;: Arte assigned downward.
+&lt;CROSS&gt;+&lt;DPAD_LR&gt;: Arte assigned to the side.</EnglishText>
       <Notes/>
       <Id>21</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>272</PointerOffset>
@@ -461,7 +478,7 @@ return to their normal flying height.</EnglishText>
     <Entry>
       <PointerOffset>464</PointerOffset>
       <JapaneseText>表示物&gt;基本</JapaneseText>
-      <EnglishText>HUD Elements - Basics</EnglishText>
+      <EnglishText>HUD - Basics</EnglishText>
       <Notes/>
       <Id>37</Id>
       <Status>Editing</Status>
@@ -531,10 +548,11 @@ to controlling a character in battle.</EnglishText>
 ついて解説します。
 
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains EBG (Emotional Brave Gauge)</EnglishText>
       <Notes/>
       <Id>44</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>564</PointerOffset>
@@ -545,10 +563,17 @@ to controlling a character in battle.</EnglishText>
 きちんと防御したりすることが出来なくなってしまいます。
 このゲージは、
 敵にダメージを与える等でどんどん増やすことが出来ます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Explanation of EBG]
+Each character has their own EBG Gauge which is
+consumed when performing actions in battle. EBG
+regenerates towards a baseline of 10. When EBG is 
+below 10 it'll be difficult to perform combos or
+defend properly.
+You can increase EBG by dealing damage among
+other actions.</EnglishText>
       <Notes/>
       <Id>45</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>576</PointerOffset>
@@ -558,10 +583,15 @@ to controlling a character in battle.</EnglishText>
 一番効率の良い方法は「通常技」を使い敵に攻撃を当てることです。
 「通常技」はＥＢＧを全く消費せずに攻撃出来る唯一の技です。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Restoring EBG]
+Since most actions have an associated EBG cost, it
+is important to replenish it throughout battle. Items
+and Artes can restore EBG, but Normal Attacks
+are the most efficient at restoring EBG since they
+do not have an EBG cost.</EnglishText>
       <Notes/>
       <Id>46</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>588</PointerOffset>
@@ -595,10 +625,12 @@ to controlling a character in battle.</EnglishText>
 
 
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains the numbers that pop up or
+change as you land or take attacks during battle.</EnglishText>
       <Notes/>
       <Id>50</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>640</PointerOffset>
@@ -609,10 +641,16 @@ to controlling a character in battle.</EnglishText>
 この数値は、敵に攻撃を当てること（ダメージを与える）で
 徐々に減っていきます。
 同時に、前述「ＥＢＧ」が増えていきます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Landing Attacks]
+When your attack connects with an enemy their HP
+is reduced by the amount shown via the damage
+number that pops up. When their HP reaches 0
+the enemy is defeated. You must defeat all enemies to
+to win a battle.
+However, their EBG will also increase.</EnglishText>
       <Notes/>
       <Id>51</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>652</PointerOffset>
@@ -622,10 +660,15 @@ to controlling a character in battle.</EnglishText>
 こちらのＨＰが０になると負けてしまうので、アイテムや術技で
 回復したり、敵の攻撃を避ける必要があります。
 ダメージを受けると、ＥＢＧも減ってしまいます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Taking Attacks]
+If you are hit by an enemy your HP will decrease
+eventually causing you to lose the battle if your HP
+reaches 0. Restore your HP with items or artes, or
+avoid enemy attacks.
+Taking damage also reduces your EBG.</EnglishText>
       <Notes/>
       <Id>52</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>664</PointerOffset>
@@ -788,10 +831,19 @@ appears at the end of a battle.</EnglishText>
 ＧＡＬＤ：　手に入れたお金
 ＧＲＡＤＥ：　その戦闘をいかにうまく戦ったかの評価値
 ＣＰ：　手に入れたコスチュームを入手する為に使うポイント</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Results Display]
+The Results Screen is displayed after battle,
+showing the following information.
+MAX DAMAGE: The highest damage you achieved
+in a single combo during that battle.
+MAX HIT: The highest hit count you achieved in
+a single combo for that battle.
+EXP: Total EXP you gained from that battle.
+GALD: Total money you gained from that battle.
+GRADE: Total grade you gained from that battle.</EnglishText>
       <Notes/>
       <Id>69</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>880</PointerOffset>
@@ -833,10 +885,14 @@ appears at the end of a battle.</EnglishText>
 溜めることで一時的に凄い力を発揮すること
 が出来ます。
 その方法について解説します。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+Every character can activate a temporary power
+boost during battle by building up their EBG
+(Emotional Brave Gauge)
+This section explains how to use Overbrave.</EnglishText>
       <Notes/>
       <Id>74</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>944</PointerOffset>
@@ -844,10 +900,12 @@ appears at the end of a battle.</EnglishText>
 オーバーブレイブとは、ＥＢＧを１００％以上に溜めてから、
 Ｌトリガー押下で一時的に凄い力を発揮出来る状態になることです。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Activating Overbrave]
+When EBG reaches 100%, press L to activate
+Overbrave, releasing the full might of your character.</EnglishText>
       <Notes/>
       <Id>75</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>956</PointerOffset>
@@ -889,10 +947,15 @@ appears at the end of a battle.</EnglishText>
 に発動することが可能です。
 その方法について解説します。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+Mystic Artes are the strongest type of attack
+a character can have, which can only be used
+while a character has unleashed their full might
+through Overbrave.
+This section explains how to use Mystic Artes.</EnglishText>
       <Notes/>
       <Id>80</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1020</PointerOffset>
@@ -902,10 +965,16 @@ appears at the end of a battle.</EnglishText>
 秘奥義を使用するには、オーバーブレイブ状態になっている時に
 敵に何か攻撃を当て、その間にＬトリガーを押す必要があります。
 秘奥義終了後、オーバーブレイブ状態が解除されます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Mystic Artes]
+Mystic Artes are the most powerful type of attack
+available to characters, denoted by a special artwork
+and animations while using them.
+To use a Mystic Arte, press L while attacking an
+enemy during Overbrave. Using a Mystic Arte will
+end your Overbrave state.</EnglishText>
       <Notes/>
       <Id>81</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1032</PointerOffset>
@@ -1053,10 +1122,12 @@ appears at the end of a battle.</EnglishText>
 
 
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains the Cooking option
+accessed through the menu.</EnglishText>
       <Notes/>
       <Id>98</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1248</PointerOffset>
@@ -1065,10 +1136,17 @@ appears at the end of a battle.</EnglishText>
 戦闘を行なう、ダンジョンから出る、等を行わない限り再度食べること
 が出来ません。
 そして、料理を作るには食材というアイテムが必要になります。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Cooking Limits]
+Eating food provides various postive effects.
+But there are limits to how much food you
+can eat at a time. Once you eat food, you
+cannot do so again until you complete a
+battle or exit a dungeon, among other
+similar actions. Cooking food requires
+certain items known as Ingredients.</EnglishText>
       <Notes/>
       <Id>99</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1260</PointerOffset>
@@ -1097,7 +1175,7 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1300</PointerOffset>
       <JapaneseText>属性&gt;基本</JapaneseText>
-      <EnglishText>Attributes - Combo</EnglishText>
+      <EnglishText>Elements - Basics</EnglishText>
       <Notes/>
       <Id>103</Id>
       <Status>Editing</Status>
@@ -1110,20 +1188,25 @@ appears at the end of a battle.</EnglishText>
 その方法について解説します。
 
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains how to battle enemies
+more effectively by taking advantage of
+their elemental weaknesses.</EnglishText>
       <Notes/>
       <Id>104</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1324</PointerOffset>
       <JapaneseText>【属性の優劣】
 
 &lt;R&gt;【属性相関図】&lt;/R&gt;</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Elemental Strengths and Weaknesses]
+
+&lt;R&gt;[Element Type Advantage Chart]&lt;/R&gt;</EnglishText>
       <Notes/>
       <Id>105</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1336</PointerOffset>
@@ -1152,10 +1235,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1376</PointerOffset>
       <JapaneseText>属性&gt;コンボ</JapaneseText>
-      <EnglishText>Attributes - Combo</EnglishText>
+      <EnglishText>Elements - Combo</EnglishText>
       <Notes/>
       <Id>109</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1388</PointerOffset>
@@ -1165,10 +1248,14 @@ appears at the end of a battle.</EnglishText>
 ここでは、属性を使った一撃必殺を狙う方法
 について解説します。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+Utilizing weaknesses can lead to advantages
+in battle. This section explains how you can
+instantly defeat enemies using elemental
+attributes.</EnglishText>
       <Notes/>
       <Id>110</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1400</PointerOffset>
@@ -1177,10 +1264,14 @@ appears at the end of a battle.</EnglishText>
 但し、成功させるにはエレメンタルアーツ持続中に様々な属性の攻撃
 を行う必要があります。
 その属性の種類が多ければ多いほど、成功率は高くなります。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Elemental Arts]
+You can instantly defeat enemies using
+Elemental Arts. When doing so, the chance
+of instantly defeating enemies increases the
+more Attributes you use in your Combo.</EnglishText>
       <Notes/>
       <Id>111</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1412</PointerOffset>
@@ -1209,10 +1300,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1452</PointerOffset>
       <JapaneseText>連携攻撃&gt;基本</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Basics</EnglishText>
       <Notes/>
       <Id>115</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1464</PointerOffset>
@@ -1222,10 +1313,13 @@ appears at the end of a battle.</EnglishText>
 
 
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos.</EnglishText>
       <Notes/>
       <Id>116</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1476</PointerOffset>
@@ -1233,10 +1327,15 @@ appears at the end of a battle.</EnglishText>
 先に「通常技」→「特技」→「奥義」の連携ルールについて触れました
 がより難度の高い一例を紹介します。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Advanced Combos]
+The Advanced Combat Controls section
+covered the rules of Chaining Attacks:
+Normals &gt; Base Artes &gt; Arcane Artes
+No we'll get into some more complex
+Combos.</EnglishText>
       <Notes/>
       <Id>117</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1488</PointerOffset>
@@ -1265,10 +1364,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1528</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用①</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (1)</EnglishText>
       <Notes/>
       <Id>121</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1540</PointerOffset>
@@ -1278,20 +1377,27 @@ appears at the end of a battle.</EnglishText>
 ここでは、敵味方の特定状態を狙った、
 やや難易度の高い連携について触れます。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos.</EnglishText>
       <Notes/>
       <Id>122</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1552</PointerOffset>
       <JapaneseText>【敵の背後を突く】
 敵を背後から攻撃することで、通常より長く固めることが出来ます。
 コレを利用すると、普段繋がらない技同士のコンボを狙えます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Backstrikes]
+Attacking an enemy from behind causes a
+longer stun time than usual, allowing you
+to create Combos that may not work from
+the front.</EnglishText>
       <Notes/>
       <Id>123</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1564</PointerOffset>
@@ -1301,10 +1407,16 @@ appears at the end of a battle.</EnglishText>
 ですが、特定の攻撃を当てることによって強制的に立たせることが
 可能です。
 立たせた後は、更に連続で攻撃を打ち込めます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Restands]
+Normally, enemies that are knocked down
+can't be hit until they stand up again. 
+However, certain attacks have "Restand" or
+"Off The Ground" properties that can hit
+enemies while they're knocked down, forcing
+them to stand back up.</EnglishText>
       <Notes/>
       <Id>124</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1576</PointerOffset>
@@ -1313,10 +1425,17 @@ appears at the end of a battle.</EnglishText>
 素早く攻撃を行うことが出来ます。
 同じ名称の術技同士も連続で出せるので、
 様々な連携攻撃を組み立てることが出来ます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Ignore the rules with Overbrave!]
+Overbrave allows you to chain any Arte
+you want in any order, ignoring chain rules.
+You can even chain the same arte into itself
+multiple times, allowing for more Combo
+Possibilites.
+However, you still won't be
+able to chain into Normal Attacks.</EnglishText>
       <Notes/>
       <Id>125</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1588</PointerOffset>
@@ -1329,10 +1448,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1604</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用②</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (2)</EnglishText>
       <Notes/>
       <Id>127</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1616</PointerOffset>
@@ -1342,10 +1461,15 @@ appears at the end of a battle.</EnglishText>
 ここでは、メニュー上で設定することで有利
 になる機能について触れます。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos. This time we'll cover
+Combos you can enable through certain
+Menu options.</EnglishText>
       <Notes/>
       <Id>128</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1628</PointerOffset>
@@ -1390,10 +1514,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1680</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用③</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (3)</EnglishText>
       <Notes/>
       <Id>133</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1692</PointerOffset>
@@ -1403,10 +1527,16 @@ appears at the end of a battle.</EnglishText>
 ここでは、より難易度の高い上級者向きの
 操作について触れます。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos. This time you should be
+getting the hang of the controls, so try
+these techniques to become a more
+Advanced player.</EnglishText>
       <Notes/>
       <Id>134</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1704</PointerOffset>
@@ -1443,10 +1573,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1756</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用④</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (4)</EnglishText>
       <Notes/>
       <Id>139</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1768</PointerOffset>
@@ -1456,10 +1586,15 @@ appears at the end of a battle.</EnglishText>
 ここでは、テクニカルスマッシュという特定
 の状況を生み出すことで戦闘後にボーナスを
 得られる機能について触れます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos. This time we will explain
+"Technical Smash" which gives you bonuses
+depending on your combos.</EnglishText>
       <Notes/>
       <Id>140</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1780</PointerOffset>
@@ -1467,10 +1602,13 @@ appears at the end of a battle.</EnglishText>
 テトラスラッシュ
 ヘキサスラッシュ
 オクトスラッシュ…</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Technical Smash examples]
+Tetra Slash
+Hexa Slash
+Octo Slash</EnglishText>
       <Notes/>
       <Id>141</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1792</PointerOffset>
@@ -1499,10 +1637,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1832</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用⑤</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (5)</EnglishText>
       <Notes/>
       <Id>145</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1844</PointerOffset>
@@ -1512,10 +1650,15 @@ appears at the end of a battle.</EnglishText>
 ここでは、オーバースマッシュという、
 多量のコンボを狙うことが可能となる操作に
 ついて触れます。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos. This time we'll explain a
+mechanic that allows you to continue your
+Combo even after an enemy's HP reaches 0.</EnglishText>
       <Notes/>
       <Id>146</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1856</PointerOffset>
@@ -1524,10 +1667,16 @@ appears at the end of a battle.</EnglishText>
 コンボ数、最大累積ダメージ等の高記録を目指すのに
 とても役に立ちます。
 敵が倒れてしまうと終了となります。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Oversmash]
+If you Activate Overbrave, you can continue
+to Combo an enemy even after their HP
+reaches 0. This is useful for attaining higher
+Combo and Damage counts on the Results
+Screen. Oversmash ends once Overbrave ends
+and the enemy will be properly defeated.</EnglishText>
       <Notes/>
       <Id>147</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1868</PointerOffset>
@@ -1556,10 +1705,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>1908</PointerOffset>
       <JapaneseText>連携攻撃&gt;応用⑥</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Combos &gt; Advanced (6)</EnglishText>
       <Notes/>
       <Id>151</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1920</PointerOffset>
@@ -1567,18 +1716,21 @@ appears at the end of a battle.</EnglishText>
 攻撃を素早く繋ぐ方法、コンボを稼ぐ方法に
 ついての応用テクニックを解説します。
 ここでは、空中戦闘について</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Overview]
+This section explains advanced techniques for
+chaining attacks and creating longer, more
+skillful Combos.</EnglishText>
       <Notes/>
       <Id>152</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1932</PointerOffset>
       <JapaneseText>【エアリアル】</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Aerial]</EnglishText>
       <Notes/>
       <Id>153</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>1944</PointerOffset>
@@ -2099,10 +2251,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>2668</PointerOffset>
       <JapaneseText>メインメニュー</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Main Menu</EnglishText>
       <Notes/>
       <Id>211</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2680</PointerOffset>
@@ -2269,10 +2421,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>2896</PointerOffset>
       <JapaneseText>料理</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Cooking</EnglishText>
       <Notes/>
       <Id>229</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2908</PointerOffset>
@@ -2323,10 +2475,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>2972</PointerOffset>
       <JapaneseText>パーティ</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Party</EnglishText>
       <Notes/>
       <Id>235</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>2984</PointerOffset>
@@ -2379,10 +2531,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>3048</PointerOffset>
       <JapaneseText>戦闘①</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Battles (1)</EnglishText>
       <Notes/>
       <Id>241</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3060</PointerOffset>
@@ -2396,10 +2548,17 @@ appears at the end of a battle.</EnglishText>
 勝利すると経験値やガルド、アイテムを入手
 できる。
 </JapaneseText>
-      <EnglishText/>
+      <EnglishText>[The Flow of Battle]
+Battles consist of enemies and allies moving and
+attacking simultaneously in real time. The fight will
+continue until one team is defeated. You have direct
+control of one character, while allies act according
+to the strategy you set.
+Winning battles earns you EXP, Gald, Grade, Items
+and CP.</EnglishText>
       <Notes/>
       <Id>242</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3072</PointerOffset>
@@ -2410,10 +2569,17 @@ appears at the end of a battle.</EnglishText>
 移動か防御でかわす。
 慣れてきたら術技やそれを連続で当てる「コ
 ンボ」を使っていこう。</JapaneseText>
-      <EnglishText/>
+      <EnglishText>[Battle Basics]
+During battle, use the D-pad to move, Circle button
+to attack, Square button to defend or X to use
+artes. Your default strategy should be to approach
+an enemy, evade or block their attacks then
+counterattack when you see an opening. Once you
+get the hang of that, chain your attacks into Artes
+to create Combos.</EnglishText>
       <Notes/>
       <Id>243</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3084</PointerOffset>
@@ -2442,10 +2608,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>3124</PointerOffset>
       <JapaneseText>戦闘②</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Battles (2)</EnglishText>
       <Notes/>
       <Id>247</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3136</PointerOffset>
@@ -2501,10 +2667,10 @@ appears at the end of a battle.</EnglishText>
     <Entry>
       <PointerOffset>3200</PointerOffset>
       <JapaneseText>戦闘③</JapaneseText>
-      <EnglishText/>
+      <EnglishText>Battles (3)</EnglishText>
       <Notes/>
       <Id>253</Id>
-      <Status>To Do</Status>
+      <Status>Editing</Status>
     </Entry>
     <Entry>
       <PointerOffset>3212</PointerOffset>
